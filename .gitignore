@@ -1,4 +1,107 @@
-node_modules
-.next
-uploads
+
+# ==========================================
+# NODE.JS DEPENDENCIES
+# ==========================================
+node_modules/
+.pnp/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ==========================================
+# NEXT.JS
+# ==========================================
+.next/
+out/
+build/
+dist/
+.vercel/
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+.env*
+!.env.example
+
+# ==========================================
+# DATABASE / DOCKER LOCAL DATA
+# ==========================================
+# Local database storage and generated data
+mysql_data/
+postgres_data/
+mariadb_data/
+database_data/
+docker-data/
+
+# Local Docker overrides
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# ==========================================
+# PRISMA
+# ==========================================
+# Keep schema and migrations tracked.
+# Ignore only generated client artifacts if applicable.
+
+# ==========================================
+# TESTING
+# ==========================================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/
+
+# ==========================================
+# LOGS
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# TYPESCRIPT / BUILD CACHE
+# ==========================================
+*.tsbuildinfo
 next-env.d.ts
+
+# ==========================================
+# EDITORS / IDE
+# ==========================================
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+.tmp/
+.temp/
+.cache/
+.eslintcache
+.turbo/
+
+# ==========================================
+# SECURITY
+# ==========================================
+*.pem
+*.key
+credentials.json
+service-account.json
